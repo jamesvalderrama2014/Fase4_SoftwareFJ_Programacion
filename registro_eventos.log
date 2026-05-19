@@ -1,0 +1,4 @@
+[2026-05-18 21:49:43] [INFO] Cliente creado: Carlos Mendoza [cite: 92]
+[2026-05-18 21:49:43] [EXCEPCION_SIMULADA] Op 2 falló por: El correo 'anagomez.mail.com' no tiene un formato válido[cite: 93]. [cite: 92]
+[2026-05-18 21:49:43] [EXCEPCION_SIMULADA] Op 3 falló por: La cédula y el nombre no pueden estar vacíos[cite: 93]. [cite: 92]
+[2026-05-18 21:49:43] [EXCEPCION_SIMULADA] Op 4 falló por: El precio base no puede ser negativo[cite: 93]. [cite: 92]
